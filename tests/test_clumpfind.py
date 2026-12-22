@@ -15,8 +15,10 @@ JUMP = 3
 
 
 def mpi_flags():
-    version = subprocess.run([MPIRUN, "--version"], capture_output=True, text=True).stdout
-    return ["--oversubscribe", "--bind-to", "none"] if "Open" in version else []
+    """Options of Open MPI to run more processes than cores; other MPI versions reject them."""
+    flags = ["--oversubscribe", "--bind-to", "none"]
+    test = subprocess.run([MPIRUN, *flags, "-np", "1", "true"], capture_output=True)
+    return flags if test.returncode == 0 else []
 
 
 FLAGS = mpi_flags()
