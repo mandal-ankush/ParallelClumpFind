@@ -1,5 +1,7 @@
 # ParallelClumpFind
 
+[![tests](https://github.com/mandal-ankush/ParallelClumpFind/actions/workflows/test.yml/badge.svg)](https://github.com/mandal-ankush/ParallelClumpFind/actions/workflows/test.yml)
+
 Finds dense clumps in 3D simulation data, in parallel with MPI. Written in C, with no
 dependencies other than MPI.
 
