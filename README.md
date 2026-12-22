@@ -53,6 +53,7 @@ The method is based on FellWalker (Berry 2015).
 3. **Merge.** Raw clumps are merged if the valley between them is shallow compared with their
    peaks. Contacts are combined over all processes first, so the decision always uses
    complete clumps. The limits are the `MERGE_*` constants in `ClumpFind.h`.
+   Unlike the 2021 paper cited below, the saddle is compared with the lower of the two peaks.
 
 The list of raw clumps and their contacts is kept on every process, which limits the size of
 problems with very many raw clumps.
