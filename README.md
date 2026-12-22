@@ -80,3 +80,7 @@ If you use this code, please cite
 [Mandal et al. 2021, MNRAS, 508, 4738](https://doi.org/10.1093/mnras/stab2822).
 The FellWalker algorithm is described in
 [Berry 2015, Astronomy and Computing, 10, 22](https://doi.org/10.1016/j.ascom.2014.11.004).
+
+## License
+
+MIT License, see `LICENSE`.
