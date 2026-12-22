@@ -1,0 +1,5 @@
+*.o
+ClumpFind
+__pycache__/
+*.flt
+*.int
